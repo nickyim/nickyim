@@ -11,7 +11,7 @@ Software Engineer at [Rokt](https://www.rokt.com) with experience in full-stack 
 - Focus areas: Full-stack development, AI/ML, Data Engineering
 
 ## 🛠️ Tech Stack
-- **Languages:** .NET (C#), Python, Java, TypeScript
+- **Languages:** Go, Python, .NET (C#), Java, TypeScript
 - **Data:** SQL, Spark, Airflow
 - **Tools:** AWS, Docker/K8s
 
