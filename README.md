@@ -16,7 +16,7 @@ Software engineer at [Rokt](https://www.rokt.com) in New York, working on identi
 Go · C# (.NET) · Python · TypeScript · Java · SQL · Spark · Airflow · AWS · Docker/K8s
 
 ## Outside work
-I play a lot of bullet chess ♟️ and analyze my games
+I play a lot of bullet chess ♟️ and built [chess-review](https://github.com/nickyim/chess-review), a Stockfish-powered game analysis app
 
 ## Links
 [Portfolio](https://nickyim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nicholas-yim/)
